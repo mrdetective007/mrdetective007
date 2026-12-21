@@ -10,4 +10,4 @@ Master of Computer Science student at the University of Sydney. Before that, two
 
 In emotional speech (RAVDESS, 24 actors), the information shared by face and voice peaks when the face leads by about 100 ms, in 24 of 24 actors. That the face moves first was already known. What is new is the method and one finding: a lag-resolved mutual-information estimator that I checked on simulations before trusting it (a naive shuffle test gave false positives every time, circular-shift surrogates 6% of the time), and the result that, at the peak, about 78% of the shared information belongs to the individual take, not the script. Pre-registered, with every deviation logged. [Code and pre-registration](https://github.com/mrdetective007/face-voice-information-flow)
 
-[mrdetective007.github.io](https://mrdetective007.github.io) · [LinkedIn](https://www.linkedin.com/in/jeetashah) · [X](https://x.com/jashah) · jeetashah25@gmail.com
+[mrdetective007.github.io](https://mrdetective007.github.io) · [LinkedIn](https://www.linkedin.com/in/jeetashah) · [X](https://x.com/_jashah_) · jeetashah25@gmail.com
