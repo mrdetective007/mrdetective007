@@ -1,34 +1,13 @@
-### Hey there, I'm Jeet Shah 👋
+## Jeet Shah
 
-> “I debug my life like I debug my code - with print statements and caffeine.” ☕💻
----
+I study how machines weigh sight, sound and language to understand the world, and what goes wrong when those senses disagree.
 
-### 🧠 Quick Peek @ Jeet Shah
+Master of Computer Science student at the University of Sydney. Before that, two and a half years at Aptiv building in-car speech and vision models that ran in under 100 ms.
 
-- 🎓 Currently pursuing **Master of Computer Science** @ **The University of Sydney** specializing in DS & AI ~ Theory of Algorithms
-- 🚀 **Ex - Software Engineer** @ APTIV - building intelligent real-time systems for in-cabin monitoring in next-gen vehicles 🚗🧠  
-- 🎓 Graduated from **BITS Pilani** (2024) - B.E. in CS with a minor in Data Science  
-- 🧠 Passionate about **Teaching machines how to think!!**  
-- 💬 🛠️ I speak fluent: `Python`, `C/C++`, `TensorFlow`, `PyTorch`, `Scikit-learn`, `Linux`, `Bash`, `and even Naive Bayes with a side of sarcasm 😉`
-- 🛠️ Competitive programmer turned system builder, now solving real-world problems with machine learning & a hint of madness  
-- 🌱 Lifelong learner - continuously exploring emerging trends in AI, ML and Mathematics. 
+### Latest: when do the face and the voice share information?
 
----
+<a href="https://github.com/mrdetective007/face-voice-information-flow"><img src="assets/itso-lag.png" width="600" alt="Mutual information between facial motion and voice across time lags, 24 actors. It peaks when the face leads the voice by about 100 ms."></a>
 
-### 📜 Certifications
+In emotional speech (RAVDESS, 24 actors), the information shared by face and voice peaks when the face leads by about 100 ms, in 24 of 24 actors. That the face moves first was already known. What is new is the method and one finding: a lag-resolved mutual-information estimator that I checked on simulations before trusting it (a naive shuffle test gave false positives every time, circular-shift surrogates 6% of the time), and the result that, at the peak, about 78% of the shared information belongs to the individual take, not the script. Pre-registered, with every deviation logged. [Code and pre-registration](https://github.com/mrdetective007/face-voice-information-flow)
 
-- 🎯 Embedded Linux Audio Development – Bootlin
----
-
-### 📫 Let's Connect
-
-<a href="mailto:jeetashah25@gmail.com"><img src="https://img.shields.io/badge/Email-%2312100E.svg?&style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/jeet-shah-b33267237/"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://github.com/mrdetective007"><img src="https://img.shields.io/badge/GitHub-%2312100E.svg?&style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="https://leetcode.com/mrdetective007/"><img src="https://img.shields.io/badge/LeetCode-%23FFA116.svg?&style=for-the-badge&logo=leetcode&logoColor=black" /></a>
-
----
-
-### 📊 GitHub Stats
-
-[![Jeet's's GitHub stats](https://github-stats-extended.vercel.app/api?username=mrdetective007)](https://github.com/stats-organization/github-stats-extended)
+[mrdetective007.github.io](https://mrdetective007.github.io) · [LinkedIn](https://www.linkedin.com/in/jeetashah) · [X](https://x.com/jashah) · jeetashah25@gmail.com
